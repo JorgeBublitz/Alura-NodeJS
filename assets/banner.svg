@@ -1,0 +1,31 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B131E"/><stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22C55E"/><stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="5" fill="url(#accent)"/>
+  <circle cx="1090" cy="82" r="42" fill="#22C55E" fill-opacity="0.16" stroke="#22C55E" stroke-width="2"/>
+  <rect x="1072" y="62" width="16" height="40" rx="3" fill="#34D399"/>
+  <rect x="1092" y="66" width="16" height="36" rx="3" fill="#2DD4BF"/>
+  <text x="56" y="70" fill="#F8FAFC" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="800">Livraria API — Node.js + Express + MongoDB</text>
+  <text x="56" y="104" fill="#A7F3D0" font-family="Segoe UI, Inter, sans-serif" font-size="16">API REST de Livraria em ESM · CRUD de Livros e Autores · Filtros, Paginação e Tratamento de Erros</text>
+  <g font-family="Segoe UI, Inter, sans-serif">
+    <rect x="56" y="140" width="255" height="96" rx="12" fill="#0F1F2E" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="183" y="178" text-anchor="middle" fill="#4ADE80" font-size="15" font-weight="700">Node.js ESM + Express</text>
+    <text x="183" y="202" text-anchor="middle" fill="#CBD5E1" font-size="12">Arquitetura MVC &amp; Rotas REST</text>
+    <rect x="333" y="140" width="255" height="96" rx="12" fill="#0F1F2E" stroke="#14B8A6" stroke-width="1.5"/>
+    <text x="460" y="178" text-anchor="middle" fill="#F8FAFC" font-size="15" font-weight="700">MongoDB &amp; Mongoose</text>
+    <text x="460" y="202" text-anchor="middle" fill="#CBD5E1" font-size="12">Relacionamento Livros / Autores</text>
+    <rect x="610" y="140" width="255" height="96" rx="12" fill="#0F1F2E" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="737" y="178" text-anchor="middle" fill="#F8FAFC" font-size="15" font-weight="700">Filtros &amp; Paginação</text>
+    <text x="737" y="202" text-anchor="middle" fill="#CBD5E1" font-size="12">Consultas Dinâmicas &amp; Ordenação</text>
+    <rect x="887" y="140" width="257" height="96" rx="12" fill="#0F1F2E" stroke="#8B5CF6" stroke-width="1.5"/>
+    <text x="1015" y="178" text-anchor="middle" fill="#C4B5FD" font-size="15" font-weight="700">Error Middleware</text>
+    <text x="1015" y="202" text-anchor="middle" fill="#CBD5E1" font-size="12">Validação &amp; Respostas Padronizadas</text>
+  </g>
+</svg>

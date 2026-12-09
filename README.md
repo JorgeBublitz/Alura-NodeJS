@@ -1,3 +1,7 @@
+﻿<div align="center">
+  <img src="./assets/banner.svg" alt="Livraria API — Node.js e MongoDB" width="100%" />
+</div>
+
 <div align="center">
 
 <h1>Livraria API — Node.js, Express &amp; MongoDB</h1>
